@@ -1,0 +1,5 @@
+PySide6
+pdfplumber
+firebirdsql
+passlib
+python-docx
